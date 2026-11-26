@@ -20,6 +20,10 @@
     </properties>
 
     <dependencies>
+        <dependency>
+            <groupId>org.springframework.kafka</groupId>
+            <artifactId>spring-kafka</artifactId>
+        </dependency>
         <!-- Web MVC para crear REST Controllers -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -116,3 +120,4 @@
         </plugins>
     </build>
 </project>
+
